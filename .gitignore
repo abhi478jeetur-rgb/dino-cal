@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+npm-debug.log
+yarn-error.log
+*.jks
+*.p8
+*.p12
+*.key
+android/
+ios/
+.DS_Store
+*.apk
+*.aab
